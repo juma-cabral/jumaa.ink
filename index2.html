@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Orçamento - JUMA TATTOO</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="tudo">
+        <section class="orcamento">
+            <header class="cabeca">
+                <h1 class="pedido">Pedido de Orçamento</h1>
+                <hr>
+               
+            </header>
+
+            <main>  
+             <form class="form-orcamento" action="#" method="post" enctype="multipart/form-data">
+                <label>
+                    <p>Descrição da tattoo </p>
+                    <textarea name="descricao" rows="4" placeholder="Descreva sua ideia..." required></textarea>
+                </label>
+
+                <div class="row">
+                    <label>
+                        <p>Tamanho (cm)</p>
+                        <input type="text" name="tamanho" placeholder="ex.: 5 x 8" required>
+                    </label>
+
+                    <label>
+                        <p>Local do corpo</p>
+                        <input type="text" name="local" placeholder="ex.: antebraço, costela" required>
+                    </label>
+                </div>
+
+                <label>
+                    <p>Referências (imagens)</p>
+                    <input type="file" name="referencias" accept="image/*" multiple>
+                </label>
+
+                <div class="row">
+                    <label>
+                        Cor
+                        <select name="cor">
+                            <option value="pb">Preto & Cinza</option>
+                            <option value="colorida">Vermelha</option>
+                        </select>
+                    </label>
+                </div>
+
+                <label>
+                    <p> Disponibilidade</p>
+                    <input type="text" name="disponibilidade" placeholder="Dias e horários que você pode" required>
+                </label>
+
+                <div class="actions">
+                    <button type="submit" class="botao">Enviar pedido</button>
+                    <button type="reset" class="botao secundario">Limpar</button>
+                </div>
+
+                <p class="nota">* Campos obrigatórios</p>
+            </form>
+        </section>
+    </main>
+     <footer class="footer">
+       <p class="footer-copy"> Copyright . 2025</p> 
+       <p class="footer-autora">Autora: Julianna Matias </p>
+    </footer>
+</body>
+</html>

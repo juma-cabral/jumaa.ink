@@ -1,0 +1,274 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.icones{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem;
+    background-color: rgb(12, 7, 7);
+}
+.icones a{
+    color: antiquewhite;
+    font-size: 1.5rem;
+}
+.icones a:hover {
+  color: #cf0000;
+}
+.icon-menu i{
+    font-size: 2rem;
+}
+.icon-menu i:hover,
+.icon-procura i:hover{
+   color: #cf0000;
+   cursor: pointer;   
+}
+
+.linha{
+    display: flex;
+    box-sizing: border-box;
+    padding: 2rem;
+    gap: 5rem;
+    align-items: center;
+}
+.icon-menu i, .icon-procura i{
+    font-size: 2rem ;
+    cursor: pointer; 
+}
+.titulo{
+    flex-grow: 1;
+    text-align: center;
+    font-family: Alfa Slab One;
+    font-weight: 400;
+}
+hr{
+  border-top:2px solid #cf0000; 
+}
+
+.infos{
+   display: flex; 
+   flex-direction: row;
+   text-align: center;
+   justify-content: center;
+   padding: 2rem;
+}
+.fotos{
+   display: flex;
+   flex-direction: row;
+   gap: 2rem;
+   padding: 1rem;
+   justify-content: center;
+   object-fit: cover;
+   flex-wrap: wrap;
+}
+img{
+    border-radius:0.5rem;
+}
+.orçamento{ 
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    padding: 2rem;
+    align-items: center;
+}
+.botao {
+    padding: 1rem 0.6rem;   
+    font-size: 0.8rem;         
+    border: none;
+    border-radius: 0.3rem;
+    background: #000000;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    font-family: Alfa Slab One;
+    width: fit-content; 
+    font-weight: 400;
+}  
+.botao:hover{
+    background-color: #cf0000;
+}  
+.minhafoto{
+    width: 20rem;
+    object-fit: cover; /*para não deformar a minha foto que tava meio feia*/
+}
+.apresentacao{
+    display: flex;
+     flex-direction: row;
+     padding: 3rem;
+     background-color: rgba(3, 2, 2, 0.97);
+     color: rgb(248, 248, 248);
+}
+.sobre{
+    padding: 4rem;
+    align-items: center; 
+    text-align: center;  
+}
+.titulo2{
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+.paragrafo{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.1rem;
+}
+.footer{
+   padding: 1rem;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   gap: 0.5rem;
+   background-color: #181212;
+}
+.footer-copy{
+ color: #f8f8f8;
+ font-family: Inter;
+ font-size: 1rem;
+ font-weight: 500;
+}
+.footer-autora{
+   color: #f8f8f8;
+   font-family: Inter;
+   font-size: 1rem;
+}
+a{
+    text-decoration: none;
+    color: rgb(250, 250, 250);
+}
+
+.pedido{
+    font-family:Alfa Slab One ;
+    font-weight: 400;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    align-items: center;
+    color: #ffffff;
+    background-color: black;
+}
+
+.sub{
+    font-size: 2rem;
+    padding: 2rem;
+    align-items: center;
+    text-align: center;
+    color: #cf0000;
+}
+.lista1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    list-style: none;
+    font-size: 1.2rem;
+}
+
+.form-orcamento {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #111; 
+    border-radius: 18px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+
+.sub {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    text-align: left;
+    color: #f5f5f5;
+}
+
+.form-orcamento label {
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    color: #fff;
+    gap: .5rem;
+    font-size: 1.5rem;
+}
+
+.form-orcamento input,
+.form-orcamento textarea,
+.form-orcamento select {
+    width: 100%;
+    padding: .8rem;
+    border-radius: 10px;
+    border: none;
+    background-color: #1d1d1d;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+}
+
+.form-orcamento input:focus,
+.form-orcamento textarea:focus,
+.form-orcamento select:focus {
+    outline: 2px solid #e1e1e1;
+}
+
+.row {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+}
+
+.row label {
+    flex: 1;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+.botaop{
+    padding: .8rem 1.2rem;
+    border: none;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: #fff;
+    color: #000;
+    transition: .3s;
+    font-family: Alfa Slab One;
+}
+
+.botaop:hover {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.botao.secundario {
+    background-color: #252525;
+    color: #ffffff;
+    border-radius: 25px;
+}
+
+.botao.secundario:hover {
+    background-color: #fff;
+    color: #cf0000;
+    font-family: Alfa Slab One;
+    font-weight: 400;
+}
+.nota {
+    margin-top: 1rem;
+    font-size: .9rem;
+    color: #cf0000;
+    text-align: center;
+}
+.form-orcamento input[type="file"] {
+    border: none;
+    padding: 0;
+    background: none;
+    color: #cf0000;
+    cursor: pointer;
+}
